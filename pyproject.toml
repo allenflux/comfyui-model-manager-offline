@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-model-manager-offline"
+description = "Offline-ready, memory-guarded ComfyUI custom node pack (ComfyUI-Model-Manager) with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "2.8.6"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-model-manager-offline"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-Model-Manager (Offline)"
+Icon = ""
