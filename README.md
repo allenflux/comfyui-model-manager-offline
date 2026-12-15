@@ -1,32 +1,49 @@
-<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="Model Manager · 浏览本地模型并查看预览图与元数据"></h1>
+# Model Manager
 
-<p align="center"><a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a></p>
+简体中文 · [English](README.en.md)
 
-在 ComfyUI 界面中浏览本地模型、预览图和元数据。通过模型管理面板查找文件、核对模型信息和管理下载任务。
+## 简介
 
-## 使用示例
+在 ComfyUI 界面中浏览本地模型、预览图和元数据。
 
-![打开模型管理面板 → 浏览本地模型目录 → 查看预览图和元数据 → 核对要加载的模型文件](docs-cn/art/workflow.svg)
+**主要功能**
+
+- 在模型面板浏览本地目录和预览图
+- 显示模型文件的元数据
+- 可在同一面板管理模型下载任务
+
+## 示例
+
+<details>
+<summary>通过预览和元数据查找模型</summary>
+
+![通过预览和元数据查找模型](docs-cn/art/workflow.svg)
+
+</details>
+
+## 使用方法
+
+在模型管理面板中浏览本地目录，通过预览图和元数据区分名称相似的文件。确认需要的模型版本后，再回到画布选择对应文件。
 
 <a name="install"></a>
 
-## 安装与定位
+## 安装
 
-接口参考版本 **2.8.7**　·　**界面或启动扩展**　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
-
-配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+先安装 [ComfyUI](https://github.com/Comfy-Org/ComfyUI) 和 `comfy-cli`，将 CLI 指向提供此版本的 Registry。
 
 ```bash
 comfy node install comfyui-model-manager-offline@2.8.7 --mode local --no-deps --exit-on-fail
 ```
 
-## 参考资料
+`--no-deps` 会跳过依赖安装，运行时使用镜像和包中已有的依赖。重启 ComfyUI 后加载扩展。
 
-[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
+参考环境为 Linux x86_64、Python 3.12 和 ComfyUI 0.48.1。
+
+---
+
+[打包说明](PACKAGING.md) · [许可协议](LICENSE)
 
 <a name="original"></a>
-
-## 原版说明
 
 <details>
 <summary>展开查看原有文档、来源与版本说明</summary>
